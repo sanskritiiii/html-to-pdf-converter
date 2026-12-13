@@ -1,0 +1,190 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+/* Card */
+.htpdf-wrapper {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.title {
+    text-align: center;
+    color: #1F6F5B;
+    margin-bottom: 20px;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    height: 200px;
+    padding: 10px 0px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: monospace;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    align-items: center;
+}
+
+button {
+      height: 45px;
+    padding: 0 20px;
+    border-radius: 25px;
+    border: none;
+    background: #1F6F5B;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* URL Input */
+.url-input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-bottom:15px;
+    box-sizing:border-box;
+}
+
+
+.url-pdf-btn{
+    padding:0 24px 12px;
+    border:none;
+    border-radius:10px;
+    background:#1F6F5B;
+    color:#fff;
+    cursor:pointer;
+    font-size:16px;
+    width:auto;
+}
+.url-btn-wrapper{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.url-pdf-btn:hover{
+    background:#174f42;
+}
+
+button:hover {
+    background: #174f42;
+}
+
+/* Preview */
+iframe {
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+        .htpdf-admin {
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            min-height: 100vh;
+        }
+
+        .htpdf-admin-card {
+            max-width: 700px;
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .shortcode-box {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #f1f1f1;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .shortcode-box code {
+            font-size: 16px;
+        }
+
+        .shortcode-box button {
+            padding: 6px 12px;
+            border: none;
+            border-radius: 6px;
+            background: #1F6F5B;
+            color: white;
+            cursor: pointer;
+        }
+
+        .shortcode-box button:hover {
+            background: #174f42;
+        }
+    
+        /* Toolbar button hover */
+.mce-btn button:hover {
+    background: #333 !important;
+    color: #fff !important;
+}
+
+/* Active/selected button */
+.mce-active button {
+    background: #000 !important;
+    color: #fff !important;
+}
+
+/* Toolbar background */
+.mce-toolbar {
+    background: #f5f5f5 !important;
+}
+
+/* Editor border */
+.mce-tinymce {
+    border: 1px solid #ccc !important;
+    border-radius: 10px !important;
+}
+
+.wp-editor-tabs {
+    float: right;
+    display: flex;
+    margin-bottom: 15px;
+}
+.pdf-download-group{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.paper-size{
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
