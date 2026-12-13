@@ -6,14 +6,13 @@ A custom WordPress plugin that allows users to convert HTML content and webpage 
 
 - Convert HTML content into PDF documents.
 - Convert webpage URLs into PDF files.
-- Simple shortcode integration.
+- Shortcode integration.
 - TinyMCE editor integration.
 - Dedicated URL-to-PDF conversion tab.
 - Multiple PDF page size options:
   - A4
   - A3
   - A5
-- Uses the Dompdf library for PDF generation.
 
 ## Technology Stack
 
@@ -23,38 +22,42 @@ A custom WordPress plugin that allows users to convert HTML content and webpage 
 - CSS
 - Dompdf
 
-## Installation
-
-1. Download or clone this repository.
-2. Upload the `html-to-pdf-converter` folder to the `/wp-content/plugins/` directory.
-3. Activate the plugin from the WordPress Admin Dashboard under **Plugins**.
-4. Configure and use the available PDF conversion functionality.
-
-## Shortcode
-
-Use the following shortcode to integrate the PDF conversion functionality:
-
-`[html_to_pdf]`
-
 ## Project Structure
 
 ```text
 html-to-pdf-converter/
 │
 ├── assets/
-├── dompdf/
-└── html-to-pdf-converter.php
+├── html-to-pdf-converter.php
+└── README.md
 ```
 
-## Requirements
+## Installation
 
-- WordPress installation
-- PHP version compatible with your WordPress installation and bundled Dompdf version
+1. Download the repository.
+2. Upload the plugin folder to the `/wp-content/plugins/` directory.
+3. Install and configure the required Dompdf dependency.
+4. Activate the plugin from the WordPress Admin Dashboard.
+
+## Shortcode
+
+Use the following shortcode:
+
+`[html_to_pdf]`
+
+## Dependencies
+
+This plugin uses the **Dompdf** PHP library for PDF generation.
+
+**Note:** Dompdf is not included in this repository. It must be installed separately and configured according to the plugin's expected dependency path before using the PDF conversion functionality.
+
+## Supported PDF Formats
+
+- A4
+- A3
+- A5
 
 ## Purpose
 
-This project was developed to provide a convenient way to generate PDF documents from HTML content and webpage URLs within WordPress.
+The plugin was developed to simplify PDF generation from HTML content and webpage URLs within WordPress.
 
-## License
-
-Check the licensing terms of the bundled Dompdf dependency before distributing this project. No separate license is specified for this plugin.
